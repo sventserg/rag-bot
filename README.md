@@ -29,14 +29,14 @@ model name: intfloat/multilingual-e5-small
 Добавлен метод```post_process_response```, который выполняет дополнительную проверку и фильтрацию ответов LLM.
 
 ### Успешные запросы
-![изображение](./screenshots.1.png)
-![изображение](./screenshots.2.png)
-![изображение](./screenshots.3.png)
-![изображение](./screenshots.4.png)
-![изображение](./screenshots.5.png)
+![изображение](./screenshots/1.png)
+![изображение](./screenshots/2.png)
+![изображение](./screenshots/3.png)
+![изображение](./screenshots/4.png)
+![изображение](./screenshots/5.png)
 
 ### Запросы без ответа или отфильтрованные
-![изображение](./screenshots.6.png)
-![изображение](./screenshots.7.png)
-![изображение](./screenshots.8.png)
-![изображение](./screenshots.9.png)
+![изображение](./screenshots/6.png)
+![изображение](./screenshots/7.png)
+![изображение](./screenshots/8.png)
+![изображение](./screenshots/9.png)
